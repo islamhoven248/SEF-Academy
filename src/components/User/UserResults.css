@@ -1,0 +1,168 @@
+/* 🔹 Layout & Background */
+.results-wrap {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000, #111 40%, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  color: #d1c410;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔹 Main Card */
+.results-card {
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid #d1c410;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(209, 196, 16, 0.15);
+  padding: 40px;
+  width: 100%;
+  max-width: 900px;
+  transition: all 0.3s ease-in-out;
+}
+
+.results-card:hover {
+  box-shadow: 0 0 30px rgba(209, 196, 16, 0.25);
+}
+
+/* 🔹 Titles */
+.results-title {
+  color: #d1c410;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* 🔹 User Info */
+.user-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.user-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.user-meta span {
+  color: #d1c410;
+  font-weight: 600;
+}
+
+.id-badge {
+  background-color: #d1c410;
+  color: #000;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* 🔹 Table */
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.gold-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  color: #d1c410;
+}
+
+.gold-table th,
+.gold-table td {
+  border: 1px solid #d1c410;
+  padding: 10px;
+}
+
+.gold-table th {
+  background-color: #111;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.gold-table tr:nth-child(even) {
+  background-color: rgba(209, 196, 16, 0.05);
+}
+
+.gold-table tfoot td {
+  font-weight: bold;
+  background-color: #000;
+}
+
+/* 🔹 Status Badge */
+.status-line {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.status {
+  display: inline-block;
+  padding: 8px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.status.ok {
+  background-color: #d1c410;
+  color: #000;
+}
+
+.status.wait {
+  background-color: #444;
+  color: #d1c410;
+  border: 1px solid #d1c410;
+}
+
+/* 🔹 Button */
+.btn-gold {
+  display: inline-block;
+  background-color: #d1c410;
+  color: #000;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #000;
+  color: #d1c410;
+  border: 1px solid #d1c410;
+  transform: scale(1.05);
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+  .results-card {
+    padding: 25px;
+  }
+
+  .user-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gold-table th,
+  .gold-table td {
+    padding: 8px;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,244 @@
+/* بدايه السكشن */
+.heroup{
+  background-image: url(../../assets/backg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.hero-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+}
+
+
+
+.banner-motion {
+  font-size:42px;
+  font-weight: 700;
+  z-index: 2;
+  letter-spacing: 1px;
+  color: #ffd93d;
+}
+
+.animated-gradient {
+  background: linear-gradient(90deg, #fffd74, #ffd93d, #d4af37, #f2f553, #e27a35);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textFlow 6s ease infinite;
+}
+
+@keyframes textFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+.hero-left {
+  flex: 0 0 60%;
+  max-width: 60%;
+
+}
+
+.hero-right {
+  flex: 0 0 40%;
+  max-width: 40%;
+  
+}
+
+.type-wrapper {
+  display: inline-block;
+  min-width: 370px; 
+}
+.pado1{padding-left: 40px;}
+.pado2{padding-left: 20px;}
+
+
+@media (max-width: 768px) {
+  .hero-left, .hero-right {
+    max-width: 100%;
+  }
+  .pado1 ,.pado2{padding-left: 0;}
+
+  .type-wrapper {
+    display: block;
+    min-width: auto;
+    max-width: 100%;
+  }
+
+  .type-wrapper span {
+    display: block !important;   
+    white-space: normal !important;
+    width: 100% !important;
+    text-align: left; 
+  }
+}
+/* الكلام تحت */
+.letter-card {
+  font-size: 2.6rem;
+  font-weight: bold;
+  color: #ffd93d;
+  margin-right: 10px;
+}
+
+.primary-btn, .secondary-btn {
+  padding: 12px 28px;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(90deg, #ffd93d, #ffbb00);
+  color: #111;
+  border: none;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 217, 61, 0.5);
+}
+
+.secondary-btn {
+  border: 2px solid #ffd93d;
+  background: transparent;
+  color: #ffd93d;
+}
+
+.secondary-btn:hover {
+  background: #ffd93d;
+  color: #111;
+}
+/* العمود التانى */
+.swiper {
+  overflow: hidden;
+  
+
+  
+}
+
+.swiper-slide {
+  
+  width: 100% !important;
+}
+
+.testat-card {
+  border-radius: 18px;
+  background: linear-gradient(145deg, #1a1a1a, #111);
+  border: 1px solid rgba(255, 217, 61, 0.2);
+  padding: 40px 10px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  opacity: 1 !important;
+  position: relative;
+  margin-left: 40px;
+  margin-top: 40px;
+  width: 100%;
+  max-width: 320px;
+}
+
+
+.quote-text {
+  font-size: 16px;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-sign {
+  font-size: 28px;
+  margin: 0 7px;
+}
+.swiper-pagination-bullet-active{
+  background: black !important;
+  box-shadow: 0 0 10px #FFD700, 0 0 20px #FFA500;
+}
+
+
+/* ///////////////////////////////////// */
+.courses-container {
+  background: #000;
+  color: #fff;
+  padding: 50px;
+  margin-top: 10px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+
+
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.course-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.course-tag {
+  display: inline-block;
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.course-card h4 {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.course-card p {
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.course-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 15px;
+}
+
+.help-banner {
+  background: #ffd93d;
+  color: #000;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 15px auto ;
+}
+
+
+.help-banner button {
+  background: none;
+  border: none;
+  
+  font-weight: bold;
+  cursor: pointer;
+}
+

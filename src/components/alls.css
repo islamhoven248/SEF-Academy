@@ -1,0 +1,176 @@
+
+/* Header */
+.header {
+  background-color: #000;
+  border-radius: 30px;
+  padding: 6px 10px;
+}
+
+.header .nav-link {
+  color: #d1c410;
+  font-weight: 500;
+  margin: 0 10px;
+  padding: 8px 16px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.header .nav-link:hover {
+  background-color: rgba(209, 196, 16, 0.1);
+  color: #fff;
+}
+
+/* Active tab style */
+.header .nav-link.active {
+  color: #000 !important;
+  background-color: #d1c410;
+  border: 2px solid #d1c410;
+  box-shadow: 0 0 10px rgba(209, 196, 16, 0.4);
+  font-weight: 600;
+  transform: scale(1.05);
+}
+
+
+.brand {
+  display: flex;
+  align-items: center; 
+  margin-right: 20px;
+}
+
+
+.brand-logo {
+  height: 50px; 
+  width: auto; 
+  object-fit: cover;}
+
+
+.brand-title {
+  font-size: 32px;
+  font-weight: 900;
+  color: #c4a107; 
+  margin: 0; 
+}
+
+
+/* footer */
+
+.row1 .col{
+  width: 20%;
+}
+
+.row1 .col h2{color:#d1c410 ;}
+
+.row1 .sub-input{
+  width: 200px;
+}
+.row1 .sub-input .btn{
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #c4a107;
+  color: #000;
+  margin-left: 5px;
+  
+}
+.row1 .brand-logo{
+  margin-left: 20px;
+  width: 200px;
+  height: auto;
+}
+.row1 .brand-logo img{
+  object-fit: contain;
+}
+
+.row2{
+  margin-top: 28px;
+  text-align: center;
+}
+.row2 .line{
+      width: 40%;
+      height: 1px;
+      margin: auto;
+      color: #d1c410 ;
+      border-bottom: 1px solid 
+}
+
+.footer-headline{
+  color: #c4a107 ;
+}
+
+
+input.form-control.custom-input {
+  background-color: #000;
+  color: #d1c410;
+  border: 1px solid transparent;
+  transition: 0.3s ease;
+}
+
+input.form-control.custom-input:focus {
+  border-color: #c4a107;
+  box-shadow: 0 0 5px #c4a107;
+  outline: none;
+}
+
+input.form-control.custom-input::placeholder {
+  color: #a2971a;
+  opacity: 0.8;
+}
+
+
+
+
+.header-form {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+}
+
+
+.header-input.form-control {
+  width: 0;
+  opacity: 0;
+  padding: 0;
+  background-color: #000;
+  color: #d1c410;
+  border: 1px solid transparent;
+  box-shadow: none;
+  transition: all 0.6s ease-in-out;
+}
+
+.header-form:hover .header-input,
+.header-form.active .header-input {
+  width: 180px;
+  opacity: 1;
+  padding: 0.375rem 0.75rem;
+  border-color: #c4a107;
+  box-shadow: 0 0 5px #c4a107;
+}
+
+.header-input::placeholder {
+  color: #a2971a;
+  opacity: 0.8;
+}
+
+.header-btn {
+  background-color: #c4a107;
+  color: #000;
+  border: 1px solid #c4a107;
+  transition: all 0.3s ease;
+}
+
+.header-btn:hover {
+  background-color: #000;
+  color: #d1c410;
+  border-color: #d1c410;
+  box-shadow: 0 0 5px #d1c410;
+}
+
+@media (max-width:768px) {
+  .row1 .brand-logo{
+  width: 90px;
+  height: auto;
+}
+  
+}

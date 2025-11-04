@@ -1,0 +1,41 @@
+.stats-section {
+  background: #000;
+  padding: 60px 20px;
+  text-align: center;
+ overflow: hidden;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.4);
+}
+
+.stat-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ffd700; 
+  margin-bottom: 10px;
+}
+
+.stat-title {
+  font-size: 16px;
+  text-transform: uppercase;
+  color: #daa520; 
+  letter-spacing: 1px;
+}
