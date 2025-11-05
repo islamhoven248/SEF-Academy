@@ -8,7 +8,7 @@ import { Nav } from "react-bootstrap";
 import "./alls.css";
 export default function Footer() {
   return (
-    <Container className="footer-container px-5 py-5 ">
+    <Container className="footer-container  py-5 ">
       <Row className="row1 d-flex justify-content-around align-content-start">
         <Col xs={3}>
         
