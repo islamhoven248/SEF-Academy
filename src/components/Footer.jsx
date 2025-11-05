@@ -13,7 +13,7 @@ export default function Footer() {
         <Col xs={3}>
         
           <h2 className="footer-headline" >About Us</h2  >
-          <p className="pacifico-font">
+          <p >
             We Want to help bring talanted students and unique startups
             together.
           </p>
