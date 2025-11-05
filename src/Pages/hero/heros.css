@@ -55,11 +55,17 @@
   display: inline-block;
   min-width: 370px; 
 }
+.swiper-pagination-bullet{
+  display: none !important;
+}
 .pado1{padding-left: 40px;}
 .pado2{padding-left: 20px;}
 
 
 @media (max-width: 768px) {
+  .hero-container {
+   margin-top: 50px;
+  }
   .hero-left, .hero-right {
     max-width: 100%;
   }
@@ -68,7 +74,7 @@
   .type-wrapper {
     display: block;
     min-width: auto;
-    max-width: 100%;
+    max-width: 90%;
   }
 
   .type-wrapper span {

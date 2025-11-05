@@ -168,9 +168,7 @@ input.form-control.custom-input::placeholder {
 }
 
 @media (max-width:768px) {
-  .header{
-    margin-bottom: 50px ;
-  }
+ 
   .row1 .brand-logo{
   width: 90px;
   height: auto;

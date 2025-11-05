@@ -26,7 +26,7 @@ export default function Footer() {
             
             <li className="list-item">
               <a className="text-decoration-none text-reset" href="">
-                Events
+              Information
               </a>
             </li>
             <li className="list-item">
@@ -36,7 +36,7 @@ export default function Footer() {
             </li>
             <li className="list-item">
               <a className="text-decoration-none text-reset" href="">
-                Information
+                 Events
               </a>
             </li>
           </ul>
