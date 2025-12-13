@@ -2,6 +2,8 @@ import React, { useEffect, useState, useRef } from "react";
 import "./StatsSection.css";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import { useLocation } from "react-router-dom";
+
 
 export default function StatsSection() {
   const stats = [
@@ -15,49 +17,54 @@ export default function StatsSection() {
   const sectionRef = useRef(null);
   const [visible, setVisible] = useState(false);
 
+  const DURATION = 2000; 
+  const INTERVAL = 16;  
+  const location = useLocation();
+
   useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
+  if (location.pathname !== "/about") return;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect(); 
-        }
-      },
-      { threshold: 0.4 }
-    );
+  AOS.init({ duration: 3500, once: true });
 
-    if (sectionRef.current) observer.observe(sectionRef.current);
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) {
+        setVisible(true);
+        observer.disconnect();
+      }
+    },
+    { threshold: 0.4 }
+  );
 
-    return () => observer.disconnect();
-  }, []);
+  sectionRef.current && observer.observe(sectionRef.current);
+
+  return () => observer.disconnect();
+}, [location.pathname]);
+
 
   useEffect(() => {
     if (!visible) return;
 
     stats.forEach((stat, i) => {
-  let start = 0;
-  const end = stat.value;
-  const duration = 1500; 
-  const increment = Math.ceil(end / 200); 
+      let current = 0;
+      const steps = DURATION / INTERVAL;
+      const increment = stat.value / steps;
 
-  setTimeout(() => {
-    const timer = setInterval(() => {
-      start += increment;
-      if (start >= end) {
-        start = end;
-        clearInterval(timer);
-      }
-      setCounts((prev) => {
-        const newCounts = [...prev];
-        newCounts[i] = start;
-        return newCounts;
-      });
-    }, 10); 
-  }, i * 300);
-});
+      const timer = setInterval(() => {
+        current += increment;
 
+        if (current >= stat.value) {
+          current = stat.value;
+          clearInterval(timer);
+        }
+
+        setCounts((prev) => {
+          const updated = [...prev];
+          updated[i] = Math.floor(current);
+          return updated;
+        });
+      }, INTERVAL);
+    });
   }, [visible]);
 
   return (
