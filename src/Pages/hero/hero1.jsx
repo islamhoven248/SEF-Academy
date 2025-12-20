@@ -87,7 +87,7 @@ export default function Hero1() {
               transition={{ duration: 0.7, delay: 3 + sefLines.length * 0.6 }}
             >
               <button className="primary-btn" onClick={() => navigate("/signup")}>Get Started</button>
-              <button className="secondary-btn">Explore</button>
+              <button className="secondary-btn" onClick={() => navigate("/login")}>Explore</button>
             </motion.div>
           </Col>
       {/* العمود اليمين  */}

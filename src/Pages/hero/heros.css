@@ -64,7 +64,11 @@
 
 @media (max-width: 768px) {
   .hero-container {
-   margin-top: 180px;
+    padding-top: 80px;
+    margin-top: 0;
+  }
+  .hero-left{
+    padding-left: 40px;
   }
   .hero-left, .hero-right {
     max-width: 100%;

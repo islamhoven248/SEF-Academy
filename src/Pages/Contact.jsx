@@ -30,7 +30,7 @@ export default function ContactUs() {
           
           <div className="social-icons d-flex flex-column gap-3 align-items-center">
             <Nav.Link
-              href="https://facebook.com"
+              href="https://www.facebook.com/p/SEF-Academy-100088343374799/"
               target="_blank"
               rel="noreferrer"
               className="social-btn facebook"
@@ -39,7 +39,7 @@ export default function ContactUs() {
             </Nav.Link>
 
             <Nav.Link
-              href="https://wa.me/201234567890"
+              href="https://wa.me/201555177645"
               target="_blank"
               rel="noreferrer"
               className="social-btn whatsapp"
@@ -47,7 +47,7 @@ export default function ContactUs() {
               <FaWhatsapp /> WhatsApp
             </Nav.Link>
 
-            <Nav.Link href="tel:+201234567890" className="social-btn phone">
+            <Nav.Link href="tel:+201555177645" className="social-btn phone">
               <FaPhoneAlt /> Call Us
             </Nav.Link>
           </div>
